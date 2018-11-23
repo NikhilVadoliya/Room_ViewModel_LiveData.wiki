@@ -1,0 +1,1 @@
+Reference link : [https://medium.com/@guendouz/room-livedata-and-recyclerview-d8e96fb31dfe](https://medium.com/@guendouz/room-livedata-and-recyclerview-d8e96fb31dfe) 
